@@ -1,0 +1,24 @@
+{
+  "name": "ptc-fast-enroll",
+  "version": "0.7.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.js",
+    "server": "node server.js",
+    "loadtest": "node loadtest/loadtest.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.9.7",
+    "nodemailer": "^6.9.14",
+    "pdfkit": "^0.15.0",
+    "qrcode": "^1.5.3",
+    "redis": "^4.7.0",
+    "compression": "^1.7.4"
+  },
+  "optionalDependencies": {
+    "bcrypt": "^5.1.1"
+  }
+}

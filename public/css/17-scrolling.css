@@ -1,0 +1,165 @@
+/* Scroll bars: long lists scroll inside their own box, so the whole page does not have to scroll */
+
+:root {
+    --list-max: min(62vh, 560px);
+}
+
+/* ---------- Thin scroll bars that match the theme ---------- */
+#spanel,
+.sidenav,
+.files,
+.rows,
+.scroll,
+.scrollbox,
+.actlist,
+.notices,
+.matches,
+.subjlist,
+.semcard,
+.plist,
+.term,
+.roster2,
+.box {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--btn) 50%, transparent) transparent;
+}
+
+#spanel::-webkit-scrollbar,
+.sidenav::-webkit-scrollbar,
+.files::-webkit-scrollbar,
+.rows::-webkit-scrollbar,
+.scroll::-webkit-scrollbar,
+.scrollbox::-webkit-scrollbar,
+.actlist::-webkit-scrollbar,
+.notices::-webkit-scrollbar,
+.matches::-webkit-scrollbar,
+.subjlist::-webkit-scrollbar,
+.semcard::-webkit-scrollbar,
+.plist::-webkit-scrollbar,
+.term::-webkit-scrollbar,
+.roster2::-webkit-scrollbar,
+.box::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+#spanel::-webkit-scrollbar-thumb,
+.sidenav::-webkit-scrollbar-thumb,
+.files::-webkit-scrollbar-thumb,
+.rows::-webkit-scrollbar-thumb,
+.scroll::-webkit-scrollbar-thumb,
+.scrollbox::-webkit-scrollbar-thumb,
+.actlist::-webkit-scrollbar-thumb,
+.notices::-webkit-scrollbar-thumb,
+.matches::-webkit-scrollbar-thumb,
+.subjlist::-webkit-scrollbar-thumb,
+.semcard::-webkit-scrollbar-thumb,
+.plist::-webkit-scrollbar-thumb,
+.term::-webkit-scrollbar-thumb,
+.roster2::-webkit-scrollbar-thumb,
+.box::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--btn) 50%, transparent);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background-clip: content-box;
+}
+
+/* ---------- Staff: the menu stays in view and the content scrolls on its own ---------- */
+@media (min-width: 901px) {
+    main:has(.staffwrap) .hero {
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    main:has(.staffwrap) .hero h1 {
+        margin: 0;
+        font-size: 1.3rem;
+    }
+
+    main:has(.staffwrap) .hero p {
+        margin: 2px 0 0;
+    }
+
+    .staffwrap {
+        margin-top: 12px;
+    }
+
+    .sidenav {
+        top: 12px;
+        max-height: calc(100vh - 190px);
+        overflow-y: auto;
+    }
+
+    #spanel {
+        max-height: calc(100vh - 190px);
+        overflow-y: auto;
+        padding-right: 6px;
+        scrollbar-gutter: stable;
+    }
+}
+
+/* ---------- Long lists inside cards ---------- */
+.files,
+.rows,
+.notices,
+.subjlist,
+.roster2,
+#spanel .docs {
+    max-height: var(--list-max);
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+.scroll {
+    max-height: var(--list-max);
+    overflow: auto;
+}
+
+.scroll thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--card);
+}
+
+/* a subject block in the Sections tab already has its own rows, so it should not scroll again */
+.subjblock .rows,
+.secrows {
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+}
+
+/* ---------- Curriculum: each semester scrolls, its title stays on top ---------- */
+.semcard {
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+.semcard .chead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--card);
+}
+
+/* ---------- Student sections: the list scrolls and the Reserve bar stays visible below it ---------- */
+.subjlist {
+    max-height: 58vh;
+}
+
+@media (max-width: 900px) {
+    .subjlist {
+        max-height: 52vh;
+    }
+
+    .semcard {
+        max-height: 420px;
+    }
+}
+
+/* ---------- Windows (modals) never grow taller than the screen ---------- */
+.modal .box {
+    max-height: 90vh;
+    overflow-y: auto;
+}

@@ -1,0 +1,138 @@
+/* Student filters, courses, ID check, receipts and lost account */
+
+.filterbar {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.6fr) repeat(4, minmax(110px, 1fr)) auto auto;
+    gap: 8px;
+    align-items: center;
+    margin: 10px 0 12px;
+}
+
+.filterbar input,
+.filterbar select {
+    width: 100%;
+    min-width: 0;
+}
+
+/* ---------- Course information line in the curriculum ---------- */
+.proginfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--bd);
+}
+
+/* ---------- ID check and receipt cards ---------- */
+.vcard {
+    border-top: 4px solid var(--y);
+    margin-bottom: 12px;
+}
+
+.vcard p {
+    margin: 8px 0;
+}
+
+.filebtn {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.filebtn.loading {
+    opacity: .6;
+    pointer-events: none;
+}
+
+.filebtn.loading::after {
+    content: " ...";
+}
+
+.sub {
+    margin: 16px 0 4px;
+    font-size: .8rem;
+    color: var(--mu);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+
+/* ---------- Register form: student number ---------- */
+.stno {
+    margin-top: 12px;
+}
+
+.stno[hidden] {
+    display: none;
+}
+
+.stno small {
+    display: block;
+    margin-top: 4px;
+    line-height: 1.4;
+    color: var(--mu);
+}
+
+/* ---------- Lost account: matching accounts and the link box ---------- */
+.matches {
+    max-height: 240px;
+    overflow-y: auto;
+    margin: 8px 0 12px;
+}
+
+.pick {
+    cursor: pointer;
+}
+
+.pick > span {
+    display: flex;
+    align-items: center;
+    gap: 4px 8px;
+    flex-wrap: wrap;
+}
+
+.pick input[type=radio] {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--btn);
+}
+
+.box .tools {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.box .tools input {
+    flex: 1;
+    min-width: 0;
+}
+
+.box .tools .btn {
+    width: auto;
+    flex: none;
+}
+
+.linkbox {
+    width: 100%;
+    font: inherit;
+    padding: 10px 12px;
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--tx);
+}
+
+@media (max-width: 1100px) {
+    .filterbar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filterbar input {
+        grid-column: 1 / -1;
+    }
+}

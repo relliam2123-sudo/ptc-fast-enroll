@@ -1,0 +1,66 @@
+/* Records, grading, promotion and the curriculum tab */
+
+.warnhint {
+    background: color-mix(in srgb,var(--y) 30%,transparent);
+    color: inherit;
+    margin-top: 8px;
+}
+
+.hero .warnhint {
+    background: #f4c20d33;
+}
+
+.curgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 12px;
+}
+
+.roster2 {
+    margin-top: 10px;
+}
+
+.grow {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--bd);
+}
+
+.grow:last-child {
+    border-bottom: 0;
+}
+
+.seg {
+    display: inline-flex;
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.seg button {
+    font: inherit;
+    font-weight: 600;
+    border: 0;
+    background: none;
+    color: var(--mu);
+    padding: 7px 14px;
+    cursor: pointer;
+    transition: background .15s,color .15s;
+}
+
+.seg button:hover {
+    background: var(--bd);
+}
+
+.seg button.on.ok {
+    background: var(--ok);
+    color: #fff;
+}
+
+.seg button.on.bad {
+    background: var(--bad);
+    color: #fff;
+}

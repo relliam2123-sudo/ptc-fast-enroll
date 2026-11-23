@@ -1,0 +1,83 @@
+/* Log in page design */
+
+.auth {
+    align-items: stretch;
+}
+
+.pitch {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    min-height: 0;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 76px 28px 32px;
+    background: linear-gradient(165deg, rgba(6, 42, 21, .93), rgba(8, 56, 27, .98));
+    animation: none;
+}
+
+.pitchbg {
+    position: absolute;
+    inset: -10px;
+    z-index: -1;
+    background: url(banner.jpg) center / cover;
+    opacity: .13;
+    filter: blur(6px) saturate(.7);
+}
+
+.pitchlogo {
+    border-radius: 50%;
+    background: #fff;
+    padding: 2px;
+    box-shadow: 0 10px 24px -8px #000a;
+    position: relative;
+    z-index: 1;
+}
+
+.pitchtag {
+    position: relative;
+    z-index: 1;
+    color: var(--y);
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-size: .72rem;
+}
+
+.pitch h1,
+.pitch p {
+    position: relative;
+    z-index: 1;
+}
+
+.pitchlist {
+    position: relative;
+    z-index: 1;
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pitchlist li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: .93rem;
+}
+
+.pitchlist li::before {
+    content: "\2713";
+    flex: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--y);
+    color: #08381b;
+    font-size: .8rem;
+    font-weight: 700;
+}

@@ -1,0 +1,115 @@
+/* Phone menu at the bottom and small screens */
+
+.bottomnav {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .staffwrap {
+        grid-template-columns: 1fr;
+    }
+
+    .sidenav {
+        position: static;
+        flex-direction: row;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .sidenav button {
+        width: auto;
+        flex: none;
+        white-space: nowrap;
+    }
+
+    .hometop {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 1080px) {
+    .secrow {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .secactions {
+        grid-column: 1 / -1;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 720px) {
+    .bottomnav {
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 6;
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+        background: var(--card);
+        border-top: 1px solid var(--bd);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+        box-shadow: 0 -10px 24px -16px #000a;
+    }
+
+    .bottomnav button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        font: inherit;
+        font-size: .7rem;
+        font-weight: 600;
+        color: var(--mu);
+        background: none;
+        border: 0;
+        padding: 6px 2px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .bottomnav button[aria-selected=true] {
+        color: var(--btn);
+        background: color-mix(in srgb, var(--btn) 14%, transparent);
+    }
+
+    .tabs {
+        display: none;
+    }
+
+    main {
+        padding-bottom: 96px;
+    }
+
+    body:has(.bottomnav) .bottom {
+        bottom: 64px;
+    }
+
+    #toast {
+        bottom: 96px;
+    }
+
+    .pitch {
+        padding: 70px 22px 26px;
+    }
+
+    .kpis {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hbar {
+        grid-template-columns: 80px 1fr 54px;
+    }
+
+    .secrow {
+        grid-template-columns: 1fr;
+    }
+
+    .listrow {
+        flex-direction: column;
+    }
+
+    .rowtools {
+        justify-content: flex-start;
+    }
+}

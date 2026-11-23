@@ -1,0 +1,59 @@
+/* Buttons and links: no underlined text, clean buttons */
+
+a {
+    text-decoration: none;
+}
+
+p a:hover,
+.consent a:hover,
+.flk a:hover {
+    text-decoration: underline;
+}
+
+.back,
+.backbtn,
+.box a {
+    text-decoration: none;
+}
+
+.link {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: background .15s;
+}
+
+.link:hover {
+    background: color-mix(in srgb, var(--btn) 12%, transparent);
+}
+
+.btn2 {
+    transition: background .15s, transform .12s;
+}
+
+.btn2:hover {
+    background: color-mix(in srgb, var(--btn) 12%, transparent);
+}
+
+.btn.sm {
+    padding: 7px 16px;
+    font-size: .9rem;
+    white-space: nowrap;
+}
+
+.btn2.sm {
+    white-space: nowrap;
+}
+
+.dangerline {
+    color: var(--bad);
+    border-color: var(--bad);
+}
+
+.dangerline:hover {
+    background: color-mix(in srgb, var(--bad) 12%, transparent);
+}
+
+.dangertext {
+    color: var(--bad);
+}

@@ -1,0 +1,8 @@
+{
+  "baseUrl": "",
+  "redisUrl": "redis://127.0.0.1:6379",
+  "phpPath": "C:\\xampp\\php\\php.exe",
+  "cloudflaredPath": "cloudflared",
+  "site": { "website": "", "social": { "facebook": "", "instagram": "", "youtube": "" } },
+  "smtp": { "host": "smtp.gmail.com", "port": 465, "user": "", "pass": "", "from": "PTC Fast-Enroll <you@gmail.com>" }
+}

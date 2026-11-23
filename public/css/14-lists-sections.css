@@ -1,0 +1,138 @@
+/* Lists, activity, sections tab and curriculum */
+
+.rows {
+    display: flex;
+    flex-direction: column;
+}
+
+.listrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--bd);
+}
+
+.listrow:last-child {
+    border-bottom: 0;
+}
+
+.listrow > div:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.listrow > div:first-child > b:first-child {
+    display: inline-block;
+    margin-right: 6px;
+}
+
+.listrow small {
+    display: block;
+}
+
+.listrow p {
+    margin: 6px 0 0;
+}
+
+.rowtools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.actlist {
+    max-height: 320px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+.actrow {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--bd);
+    font-size: .9rem;
+}
+
+.actrow:last-child {
+    border-bottom: 0;
+}
+
+.actrow small {
+    display: block;
+}
+
+.dot {
+    flex: none;
+    width: 9px;
+    height: 9px;
+    margin-top: 6px;
+    border-radius: 50%;
+    background: var(--btn);
+}
+
+
+/* ---------- Sections tab: one block per subject ---------- */
+.subjblock {
+    margin-bottom: 12px;
+}
+
+.secrows {
+    display: flex;
+    flex-direction: column;
+}
+
+.secrow {
+    display: grid;
+    grid-template-columns: 110px minmax(150px, 1.4fr) 140px minmax(120px, 1fr) 230px;
+    gap: 10px 16px;
+    align-items: center;
+    padding: 12px 0;
+    border-top: 1px solid var(--bd);
+}
+
+.secname {
+    font-weight: 700;
+}
+
+.secsched {
+    color: var(--mu);
+    font-size: .9rem;
+}
+
+.secseats .meter {
+    margin: 0 0 4px;
+}
+
+.secchips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.secactions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+
+/* ---------- Curriculum ---------- */
+.semgrid {
+    align-items: stretch;
+}
+
+.semcard .chead {
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--bd);
+}
+
+.subrow .btn2.sm {
+    padding: 3px 10px;
+}

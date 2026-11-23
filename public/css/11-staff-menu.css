@@ -1,0 +1,97 @@
+/* Page widths and the staff side menu */
+
+main:has(.staffwrap) {
+    max-width: 1240px;
+}
+
+.panel > .c,
+.panel > .kpis,
+.panel > .hometop,
+.panel > .datesbar {
+    margin-bottom: 12px;
+}
+
+.panel > :last-child {
+    margin-bottom: 0;
+}
+
+
+/* ---------- Staff side menu ---------- */
+.staffwrap {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+    margin-top: 16px;
+}
+
+.sidenav {
+    position: sticky;
+    top: 84px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px;
+    background: color-mix(in srgb, var(--card) 85%, transparent);
+    border: 1px solid var(--bd);
+    border-radius: 14px;
+    backdrop-filter: blur(6px);
+}
+
+.sidenav button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    font: inherit;
+    font-weight: 600;
+    text-align: left;
+    color: var(--mu);
+    background: none;
+    border: 0;
+    padding: 10px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+}
+
+.sidenav button svg {
+    flex: none;
+}
+
+.sidenav button span {
+    flex: 1;
+}
+
+.sidenav button:hover {
+    background: color-mix(in srgb, var(--btn) 12%, transparent);
+    color: var(--tx);
+}
+
+.sidenav button[aria-selected=true] {
+    background: linear-gradient(135deg, var(--btn), color-mix(in srgb, var(--btn) 70%, #f4c20d));
+    color: var(--on);
+}
+
+.badge {
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 99px;
+    display: grid;
+    place-items: center;
+    background: var(--bad);
+    color: #fff;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.badge[hidden] {
+    display: none;
+}
+
+.tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
