@@ -1,0 +1,10 @@
+{
+  "jwtSecret": "REPLACE_WITH_YOUR_RANDOM_SECRET_KEY",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "user": "YOUR_GMAIL_ADDRESS@gmail.com",
+    "pass": "YOUR_16_CHAR_GOOGLE_APP_PASSWORD",
+    "from": "PTC Fast-Enroll <YOUR_GMAIL_ADDRESS@gmail.com>"
+  }
+}
